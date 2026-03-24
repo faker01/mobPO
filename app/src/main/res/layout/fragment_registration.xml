@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.AppCompat.Light"
+    android:id="@+id/ConstraintLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+        <TextView
+            android:id="@+id/textViewRegistration"
+            android:layout_width="270dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="30dp"
+            android:text="Регистрация"
+            android:textAlignment="center"
+            android:textSize="40sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.496"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+            <Button
+                android:id="@+id/buttonEmail"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:text="По Email"
+                app:layout_constraintEnd_toStartOf="@+id/buttonPhone"
+                app:layout_constraintStart_toStartOf="@+id/textViewRegistration"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistration" />
+
+            <Button
+                android:id="@+id/buttonPhone"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="10dp"
+                android:text="По номеру"
+                app:layout_constraintEnd_toEndOf="@+id/textViewRegistration"
+                app:layout_constraintStart_toEndOf="@+id/buttonEmail"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistration" />
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/editTextInput"
+            android:layout_width="233dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:ems="10"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:textAlignment="center"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="@+id/textViewRegistration"
+            app:layout_constraintStart_toStartOf="@+id/textViewRegistration"
+            app:layout_constraintTop_toBottomOf="@+id/buttonEmail" />
+
+            <EditText
+                android:id="@+id/editTextPassword"
+                android:layout_width="236dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:ems="10"
+                android:hint="Пароль"
+                android:inputType="textPassword"
+                android:textAlignment="center"
+                android:textSize="20sp"
+                app:layout_constraintEnd_toEndOf="@+id/editTextInput"
+                app:layout_constraintStart_toStartOf="@+id/editTextInput"
+                app:layout_constraintTop_toBottomOf="@+id/editTextInput" />
+
+            <EditText
+                android:id="@+id/editTextConfirmPassword"
+                android:layout_width="236dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:ems="10"
+                android:hint="Повторите пароль"
+                android:inputType="textPassword"
+                android:textAlignment="center"
+                android:textSize="20sp"
+                app:layout_constraintEnd_toEndOf="@+id/editTextPassword"
+                app:layout_constraintStart_toStartOf="@+id/editTextPassword"
+                app:layout_constraintTop_toBottomOf="@+id/editTextPassword" />
+
+            <Button
+                android:id="@+id/buttonRegister"
+                android:layout_width="260dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="60dp"
+                android:backgroundTint="#C7EA46"
+                android:text="Зарегистрироваться"
+                app:layout_constraintEnd_toEndOf="@+id/editTextConfirmPassword"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/editTextConfirmPassword"
+                app:layout_constraintTop_toBottomOf="@+id/editTextConfirmPassword" />
+
+            <Button
+                android:id="@+id/buttonToLogin"
+                android:layout_width="263dp"
+                android:layout_height="42dp"
+                android:backgroundTint="@color/white"
+                android:text="Войти"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/buttonRegister" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "475547120477",
+    "project_id": "phonerating-321a9",
+    "storage_bucket": "phonerating-321a9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475547120477:android:b10dead8aacac9e6216eb4",
+        "android_client_info": {
+          "package_name": "com.maksimenko"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaErZJvtRv1oIKHFXu8W6N8yc2hDCbyyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

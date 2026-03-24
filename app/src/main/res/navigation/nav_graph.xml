@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/SplashFragment">
+
+    <fragment
+        android:id="@+id/FirstFragment"
+        android:name="com.maksimenko.FirstFragment"
+        android:label="FirstFragment" />
+    <fragment
+        android:id="@+id/SecondFragment"
+        android:name="com.maksimenko.SecondFragment"
+        android:label="SecondFragment" />
+    <fragment
+        android:id="@+id/SplashFragment"
+        android:name="com.maksimenko.SplashFragment"
+        android:label="SplashFragment" >
+        <action
+            android:id="@+id/action_SplashFragment_to_RegistrationFragment"
+            app:destination="@id/RegistrationFragment" />
+        <action
+            android:id="@+id/action_SplashFragment_to_SecondFragment"
+            app:destination="@id/SecondFragment" />
+        <action
+            android:id="@+id/action_SplashFragment_to_LoginFragment"
+            app:destination="@id/LoginFragment" />
+        <action
+            android:id="@+id/action_SplashFragment_to_FirstFragment"
+            app:destination="@id/FirstFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/LoginFragment"
+        android:name="com.maksimenko.LoginFragment"
+        android:label="LoginFragment" />
+    <fragment
+        android:id="@+id/RegistrationFragment"
+        android:name="com.maksimenko.RegistrationFragment"
+        android:label="RegistrationFragment" />
+</navigation>
